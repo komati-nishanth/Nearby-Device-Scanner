@@ -4,6 +4,11 @@
 #include "ble_scan.h"
 #include "wifi_sniff.h"
 
+// Tell Arduino ESP32 core 3.x NOT to release BLE controller memory during boot
+extern "C" bool bleInUse(void) {
+    return true;
+}
+
 static uint32_t s_lastHeartbeatMs = 0;
 
 void setup() {

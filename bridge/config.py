@@ -4,7 +4,7 @@ import sys
 # Load environment variables if available
 BACKEND_URL = os.environ.get("BACKEND_URL", "http://localhost:4000")
 SENSOR_ID = os.environ.get("SENSOR_ID", "esp32-1")
-SERIAL_PORT = os.environ.get("SERIAL_PORT", "COM3")
+SERIAL_PORT = os.environ.get("SERIAL_PORT", "COM5")
 SERIAL_BAUD = int(os.environ.get("SERIAL_BAUD", 921600))
 
 # Batching & upload settings

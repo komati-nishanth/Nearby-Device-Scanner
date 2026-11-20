@@ -2,6 +2,7 @@
 #include "emitter.h"
 #include "../include/config.h"
 #include <esp_wifi.h>
+#include <esp_event.h>
 #include <esp_system.h>
 #include <string.h>
 
@@ -74,6 +75,7 @@ static void IRAM_ATTR wifiPromiscuousRxCb(void* buf, wifi_promiscuous_pkt_type_t
 }
 
 void initWifiSniff() {
+    esp_event_loop_create_default();
     wifi_init_config_t cfg = WIFI_INIT_CONFIG_DEFAULT();
     esp_wifi_init(&cfg);
     esp_wifi_set_storage(WIFI_STORAGE_RAM);
