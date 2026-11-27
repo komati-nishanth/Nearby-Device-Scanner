@@ -258,3 +258,5 @@ Base URL: `http://localhost:4000/api`
 2. **No Payload Capture**: The sniffer ignores packet payloads, encrypted frames, SSIDs, and user content.
 3. **Short-Term Data Retention**: MongoDB TTL indexes automatically drop raw sightings after 24 hours.
 4. **Honest Estimation**: Mobile operating systems rotate MAC addresses periodically for privacy. The dashboard clearly presents device counts as **statistical approximations**, not exact headcounts or absolute physical locations.
+#   N e a r b y - D e v i c e - S c a n n e r  
+ 
